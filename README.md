@@ -1,5 +1,7 @@
 # The Backrooms VR
 
+**Demo en línea:** [https://paualba.github.io/BackroomsVR/](https://paualba.github.io/BackroomsVR/) (no requiere instalación)
+
 Panorama 360° navegable en realidad virtual de un mapa inspirado en los Backrooms, modelado en Blender con Geometry Nodes.
 
 ## Stack
@@ -7,7 +9,7 @@ Panorama 360° navegable en realidad virtual de un mapa inspirado en los Backroo
 - Blender (modelado y render del panorama equirectangular)
 - A-Frame 1.5.0 (visor 360° con modo VR)
 
-## Ejecutar
+## Ejecutar en local
 
 ```bash
 npx serve .
